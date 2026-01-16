@@ -1,0 +1,184 @@
+/* ===== GLOBAL RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* ===== BODY ===== */
+body {
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(
+        135deg,
+        #0b1024,
+        #0c1c22
+    );
+    color: #ffffff;
+    padding: 30px;
+}
+
+/* ===== TITLE ===== */
+h1 {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 40px;
+    color: #ffb703;
+    letter-spacing: 1px;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+    padding-top: 30px;
+}
+
+/* ===== NOTE CARD ===== */
+.NotesBox {
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(10px);
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+   
+  
+}
+
+.NotesBox:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* ===== DATE + BUTTONS ===== */
+.dateandbtns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: #ffd166;
+    margin-bottom: 15px;
+}
+
+.dateandbtns span {
+    display: flex;
+    gap: 10px;
+}
+
+/* ===== NOTE TEXT ===== */
+.NotesBox p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #e5e5e5;
+    margin-bottom: 20px;
+}
+
+/* ===== BUTTONS ===== */
+.btn {
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff7a18, #ffb703);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #ffb703, #ff7a18);
+    transform: scale(1.05);
+}
+
+/* ===== VIEW BUTTON ALIGN ===== */
+.NotesBox > .btn {
+    display: inline-block;
+    margin-top: 10px;
+}
+.Createbtn{
+    position:absolute;
+    top:45px;
+    right: 30px;
+    text-decoration: none;
+    padding: 12px 50px;
+    border-radius: 6px;
+    font-size:16px;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff7a18, #ffb703);
+    transition: all 0.3s ease;
+
+    &:hover {
+    background: linear-gradient(135deg, #ffb703, #ff7a18);
+    transform: scale(1.05);
+}
+
+}
+
+
+
+/* view ejs css code  */
+
+
+
+/* ===== VIEW NOTE CONTAINER ===== */
+.NotesviewBox {
+    max-width: 900px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(14px);
+    border-radius: 16px;
+    padding: 30px 35px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45);
+}
+
+/* ===== DATE + BUTTON ROW ===== */
+.dateandbtnsviewbox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ffb703;
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+}
+
+.dateandbtnsviewbox span {
+    display: flex;
+    gap: 12px;
+}
+
+/* ===== NOTE CONTENT ===== */
+.NotesviewBox p {
+    font-size: 1.15rem;
+    line-height: 1.8;
+    color: #e5e7eb;
+    margin-bottom: 35px;
+    white-space: pre-wrap;
+}
+
+/* ===== BUTTONS ===== */
+.viewboxbtn {
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(135deg, #ff7a18, #ffb703);
+    transition: all 0.3s ease;
+}
+
+.viewboxbtn:hover {
+    background: linear-gradient(135deg, #ffb703, #ff7a18);
+    transform: translateY(-2px) scale(1.05);
+}
+
+/* ===== BOTTOM VIEW BUTTON ALIGN ===== */
+.NotesviewBox > .viewboxbtn {
+    display: inline-block;
+}

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post" action="/todo/<%=val.id%>?_method=PATCH">
+        <input type="text" name="Task" id="Task" 
+        value="<%=val.Task%>"
+        >
+        <label for="Task">Task</label>
+        <input type="date" name="date" id="date"
+        value="<%=new Date(val.date).toISOString().slice(0,10)%>"
+        >
+        <button>Submit</button>
+
+    </form>
+</body>
+</html>

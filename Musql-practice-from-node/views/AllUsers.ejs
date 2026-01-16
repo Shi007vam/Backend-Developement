@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>username</th>
+            <th>email</th>
+            <th>password</th>
+        </tr>
+        <%for(let i of arr){%>
+            <tr>
+                <td>
+                    <%=i.id%>
+                </td>
+                <td>
+                    <%=i.username%>
+                </td>
+                <td>
+                    <%=i.email%>
+                </td>
+                <td>
+                    <%=i.password%>
+                </td>
+                <td>
+                    <form method="get" action="/user/<%=i.id%>/edit">
+                        <button>Edit</button>
+                    </form>
+                </td>
+                <td>
+                    <form method="post" action="/user/<%=i.id%>?_method=DELETE">
+                        <button>Delete</button>
+                    </form>
+                </td>
+            </tr>
+            <%}%>
+                <form method="get" action="/createuser">
+                    <button class="createbtn">Create User</button>
+                </form>
+    </table>
+
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <h1>Shivam's Note App</h1>
+    <div class="container">
+
+        <%for(let i of NoteArray){%>
+            <div class="NotesBox">
+                <h2 class="dateandbtns">
+                    <%=new Date(i.date).toLocaleDateString()%>
+                        <span>
+                            <span>
+                                <form method="post" action="/Notes/<%=i.id%>?_method=DELETE">
+                                    <button class="btn">Delete</button>
+                                </form>
+                            </span>
+
+                            <span>
+                                <a href="http://localhost:3000/Notes/edit/<%=i.id%>" class="btn">edit</a>
+                            </span>
+                        </span>
+                </h2>
+                <p>
+                    <%=i.Note%>
+                </p>
+                <a href="http://localhost:3000/Notes/view/<%=i.id%>" class="btn">view</a>
+
+
+            </div>
+            <%}%>
+
+            <a href="http://localhost:3000/Notes/new" class="Createbtn">Create Notes ></a>
+    </div>
+
+</body>
+
+</html>

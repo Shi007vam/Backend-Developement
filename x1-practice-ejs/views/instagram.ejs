@@ -1,0 +1,12 @@
+<%-include("includes/Head.ejs")%>
+<body>
+    <h1>Helle @<%=value.name %></h1>
+    <button>Follow</button>
+    <button>Message</button>
+<hr>
+<% for(let i of value.posts){%>
+<img src="<%=i.image%>" alt="image">
+<span>Folloers <%= i.likes%></span>
+<span>Followings <%=i.comments%></span>
+<% }%>
+</body>

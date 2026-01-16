@@ -1,0 +1,95 @@
+/* Body Background (Dark Gradient) */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #2b2b2b, #333333, #3c3b3b);
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+}
+
+/* Main Title */
+h1 {
+    text-align: center;
+    color: #e0e0e0;
+    margin-top: 20px;
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+/* Grid Container */
+.PostContainer {
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Individual Post Card */
+.Postbox {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.Postbox:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+}
+
+/* Username */
+.Postbox h1 {
+    font-size: 20px;
+    color: #ffeea8;
+    margin-bottom: 8px;
+}
+
+/* Content */
+.Postbox h3 {
+    font-size: 15px;
+    color: #d0d0d0;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+
+.anchorbtn {
+    display: inline-block;
+    padding: 12px 26px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.623);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    margin-left: 70px;
+
+    /* Glowing effect */
+    box-shadow: 0 0 10px #8a64ff, 
+                0 0 20px #8a64ff,
+                inset 0 0 10px #8a64ff40;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Glow */
+.anchorbtn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px #a37fff,
+                0 0 25px #a37fff,
+                0 0 40px #a37fff;
+}
+
+/* Centering if needed */
+.anchorbtn-container {
+    text-align: center;
+    margin: 20px 0;
+}

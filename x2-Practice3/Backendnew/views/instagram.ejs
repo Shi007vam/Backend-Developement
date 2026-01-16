@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Hello <%= username%> this insta page </h1>
+    <button>Follow </button>
+    <button>Message</button>
+    <hr>
+
+    <h1>This page is belonge to <%=value.name%></h1>
+    <p>followers:<%=value.followers%></p>
+    <p>following:<%=value.following%></p>
+    <%for(let i of value.posts){ %>
+        <img src="<%=i.image%>" alt="">
+        <button>likes:<%=i.likes%></button>
+         <button>comments:<%=i.comments%></button>
+     <%}%>
+</body>
+</html>

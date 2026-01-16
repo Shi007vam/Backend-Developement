@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post" action="/Notes/<%=i.id%>?_method=PATCH">
+        <input type="text" placeholder="Enter your Note " name="Note" id="Note"
+        value="<%=i.Note%>"
+        
+        >
+        <input type="date" name="date" id="date"
+        value="<%=i.date%>"
+        
+        >
+        <button type="submit">Submit</button>
+
+    </form>
+    
+</body>
+</html>

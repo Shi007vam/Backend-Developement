@@ -1,0 +1,123 @@
+/* Body - Eye Friendly Dark Gradient */
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0c0f14, #1a1f27, #0d1015);
+    color: #e6e6e6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+ 
+    gap: 15px;
+    
+}
+
+/* Main Title */
+h1 {
+    text-align: center;
+    margin: 25px 0;
+    font-size: 32px;
+    color: #f0f0f0;
+    letter-spacing: 1px;
+}
+
+/* Todo Container */
+/* .container {
+    width: 90%;
+    max-width: 750px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-bottom: 40px;
+} */
+
+/* Individual Todo Box */
+.todobox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 15px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+    transition: 0.3s ease;
+    width:700px
+}
+
+/* Hover Lift Effect */
+.todobox:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+/* Todo Text */
+.todobox p {
+    margin: 0 10px;
+    flex: 1;
+    font-size: 17px;
+    color: #cfcfcf;
+}
+
+/* Checkbox */
+.todobox input[type="checkbox"],.check {
+    width: 20px;
+    height: 20px;
+    accent-color: #8a64ff; /* premium violet glow */
+}
+.check {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 8px #8a64ff44, 
+                inset 0 0 4px #8a64ff22;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s ease;
+    padding: 0;
+    margin: 0;
+}
+
+/* Buttons (Edit + Create Btn) */
+.btn {
+    display: inline-block;
+    padding: 10px 18px;
+    margin-top: 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 12px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(6px);
+
+    box-shadow: 0 0 12px #8a64ff44, 
+                0 0 20px #8a64ff33,
+                inset 0 0 8px #8a64ff22;
+
+    transition: 0.3s ease;
+}
+
+/* Hover Glow */
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px #a37fff,
+                0 0 30px #a37fff88;
+}
+
+/* Center the bottom Create btn */
+body > .btn {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+}

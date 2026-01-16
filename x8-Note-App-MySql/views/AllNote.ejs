@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <nav>
+        <div class="navbar">
+            <h1>Shivam's App</h1>
+            <form method="get" action="/note/create">
+                <button>Create Note</button>
+            </form>
+        </div>
+    </nav>
+    <div class="container">
+        <%for(let i of val){%>
+            <div class="notebox">
+                <p><%=i.title%></p>
+                <p><%=i.description%></p>
+                <form method="post" action="/note/<%=i.id%>?_method=DELETE">
+                    <button>Delete</button>
+                </form>
+                <form method="get" action="/note/<%=i.id%>/edit">
+                    <button>Edit</button>
+                </form>
+                
+            </div>
+        <%}%>
+    </div>
+</body>
+</html>

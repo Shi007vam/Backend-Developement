@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="contailner">
+        <form method="get" action="/todo/create">
+            <button>Create new todo</button>
+        </form>
+        
+
+
+        <%for(let val of arr){%>
+
+        <div class="todobox">
+            <input type="checkbox" name="IsComplete" id="IsComplete" >
+            <p class="Task"><%=val.task%></p>
+            <form method="post" action="/todo/<%=val.id%>?_method=DELETE">
+
+                <button class="btn">Delete</button>
+            </form>
+            <form method="get" action="/todo/<%=val.id%>/edit">
+
+                <button class="btn">Edit</button>
+            </form>
+        </div>
+        <%} %>
+    </div>
+</body>
+</html>

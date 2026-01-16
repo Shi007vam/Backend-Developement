@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <h1> Shivam's Todo APP</h1>
+
+    <% for(let i of val){%>
+        <div class="todobox">
+            <form method="post" action="/todo/<%=i.id%>/check?_method=PATCH">
+
+                <input type="checkbox" name="isComplete" id="isComplete"
+                <%=i.IsComplete?"checked":""%>
+                onchange="this.form.submit()"
+                >
+            </form>
+
+            <p>
+                <%=i.Task%> . <span style="margin-left: 20px;"> Date:</span>
+                    <%=new Date(i.date).toLocaleDateString()%>
+            </p>
+            <a href="http://localhost:3000/todo/<%=i.id%>/edit" class="btn">Edit</a>
+            <form method="post" action="/todo/<%=i.id%>?_method=DELETE">
+                <button class="btn" type="submit">Delete</button>
+            </form>
+        </div>
+        <%}%>
+            <a href="http://localhost:3000/todo/new" class="btn" style="position: absolute;right: 10px;top: 10px;">
+                Create New Todo</a>
+
+</body>
+
+</html>

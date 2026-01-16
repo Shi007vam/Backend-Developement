@@ -1,0 +1,257 @@
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+button {
+    cursor: pointer;
+}
+
+
+/* ============================================
+   ALLNOTE.EJS STYLES
+   ============================================ */
+
+/* Navbar */
+nav .navbar {
+    background-color: #2a2a2a;
+    padding: 20px 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+nav .navbar h1 {
+    color: #4fc3f7;
+    font-size: 28px;
+}
+
+nav .navbar button {
+    background-color: #4fc3f7;
+    color: #1a1a1a;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+nav .navbar button:hover {
+    background-color: #29b6f6;
+}
+
+/* Container */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Note Box */
+.notebox {
+    background-color: #2a2a2a;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #3a3a3a;
+}
+
+.notebox p:first-child {
+    font-size: 20px;
+    font-weight: 700;
+    color: #4fc3f7;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4fc3f7;
+    padding-bottom: 10px;
+}
+
+.notebox p:nth-child(2) {
+    font-size: 16px;
+    color: #b0b0b0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.notebox form {
+    display: inline-block;
+}
+
+.notebox button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-right: 10px;
+}
+
+.notebox form[action*="DELETE"] button {
+    background-color: #e57373;
+    color: #1a1a1a;
+}
+
+.notebox form[action*="DELETE"] button:hover {
+    background-color: #ef5350;
+}
+
+.notebox form[action*="edit"] button {
+    background-color: #81c784;
+    color: #1a1a1a;
+}
+
+.notebox form[action*="edit"] button:hover {
+    background-color: #66bb6a;
+}
+
+
+/* ============================================
+   NEWNOTE.EJS STYLES
+   ============================================ */
+
+.newForm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.newForm form {
+    background-color: #2a2a2a;
+    padding: 40px;
+    border-radius: 10px;
+    width: 500px;
+    border: 1px solid #3a3a3a;
+}
+
+.newForm input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #3a3a3a;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-size: 16px;
+}
+
+.newForm input[type="text"]:focus {
+    outline: none;
+    border-color: #4fc3f7;
+}
+
+.newForm textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #3a3a3a;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-size: 16px;
+    min-height: 150px;
+    resize: vertical;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.newForm textarea:focus {
+    outline: none;
+    border-color: #4fc3f7;
+}
+
+.newForm button {
+    width: 100%;
+    padding: 15px;
+    background-color: #4fc3f7;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.newForm button:hover {
+    background-color: #29b6f6;
+}
+
+
+/* ============================================
+   EDIT.EJS STYLES
+   ============================================ */
+
+.editForm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.editForm form {
+    background-color: #2a2a2a;
+    padding: 40px;
+    border-radius: 10px;
+    width: 500px;
+    border: 1px solid #3a3a3a;
+}
+
+.editForm input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #3a3a3a;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-size: 16px;
+}
+
+.editForm input[type="text"]:focus {
+    outline: none;
+    border-color: #81c784;
+}
+
+.editForm textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #1a1a1a;
+    border: 1px solid #3a3a3a;
+    border-radius: 5px;
+    color: #e0e0e0;
+    font-size: 16px;
+    min-height: 150px;
+    resize: vertical;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.editForm textarea:focus {
+    outline: none;
+    border-color: #81c784;
+}
+
+.editForm button {
+    width: 100%;
+    padding: 15px;
+    background-color: #81c784;
+    color: #1a1a1a;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.editForm button:hover {
+    background-color: #66bb6a;
+}
